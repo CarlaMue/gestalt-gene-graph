@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gene-graph"
+name = "gestalt-gene-graph"
 version = "1.0.0"
 description = "Gene graphs aligned with facial phenotype similarity for rare disease gene prioritisation"
 readme = "README.md"

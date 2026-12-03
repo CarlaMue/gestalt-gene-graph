@@ -30,8 +30,8 @@ data/README.md       which input data are needed and where to get them
 ## Installation
 
 ```bash
-git clone <this repository> gene-graph && cd gene-graph
-conda create -n gene-graph python=3.11 && conda activate gene-graph
+git clone https://github.com/CarlaMue/gestalt-gene-graph.git && cd gestalt-gene-graph
+conda create -n gestalt-gene-graph python=3.11 && conda activate gestalt-gene-graph
 pip install -e .
 ```
 
