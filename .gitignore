@@ -1,0 +1,8 @@
+# input data (see data/README.md) and everything the pipeline writes
+data/*
+!data/README.md
+results/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
